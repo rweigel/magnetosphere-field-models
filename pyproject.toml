@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magnetosphere-field-models"
+version = "0.0.1"
+description = "Tools for computing and plotting magnetosphere field model results"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy",
+  "matplotlib",
+  "pandas",
+  "tabulate",
+  "datetick @ git+https://github.com/rweigel/datetick@main",
+  "utilrsw[mpl,io] @ git+https://github.com/rweigel/utilrsw@main",
+  "spacepy_field @ git+https://github.com/rweigel/spacepy-field.git@main",
+]
